@@ -27088,14 +27088,14 @@
         "portraitId": "portrait-0043",
         "draftSeason": 2026,
         "draftNum": 1,
-        "generatedHeightInches": 75
+        "generatedHeightInches": 77
       },
       "personality": {
-        "loyalty": 36,
+        "loyalty": 80,
         "greed": 21,
-        "ambition": 21,
-        "personality": 55,
-        "workEthic": 88
+        "ambition": 81,
+        "personality": 95,
+        "workEthic": 95
       },
       "ratings": {
         "speed": 99,
@@ -27139,9 +27139,9 @@
           0,
           0,
           0,
-          -1,
-          -111,
-          -161,
+          0,
+          0,
+          0,
           -210,
           -251,
           -291,
@@ -27154,8 +27154,6 @@
           -572,
           -613,
           -653,
-          -691,
-          -730,
           -770
         ]
       },
@@ -27212,8 +27210,8 @@
         "loyalty": 62,
         "greed": 59,
         "ambition": 62,
-        "personality": 42,
-        "workEthic": 72
+        "personality": 72,
+        "workEthic": 82
       },
       "ratings": {
         "speed": 81,
@@ -27254,10 +27252,10 @@
           0,
           0,
           0,
-          -84,
-          -143,
-          -201,
-          -259,
+          0,
+          0,
+          0,
+          0,
           -317,
           -375,
           -432,
@@ -27273,8 +27271,6 @@
           -940,
           -990,
           -1040,
-          -1090,
-          -1140,
           -1190
         ]
       },
@@ -27331,10 +27327,10 @@
       },
       "personality": {
         "loyalty": 86,
-        "greed": 95,
+        "greed": 45,
         "ambition": 24,
         "personality": 83,
-        "workEthic": 32
+        "workEthic": 72
       },
       "ratings": {
         "speed": 89,
@@ -27373,8 +27369,8 @@
           0,
           0,
           0,
-          -86,
-          -144,
+          0,
+          0,
           -202,
           -259,
           -317,
@@ -27572,8 +27568,8 @@
         "loyalty": 60,
         "greed": 67,
         "ambition": 53,
-        "personality": 49,
-        "workEthic": 34
+        "personality": 69,
+        "workEthic": 74
       },
       "ratings": {
         "speed": 74,
@@ -27608,8 +27604,8 @@
           0,
           0,
           0,
-          -81,
-          -149,
+          0,
+          0,
           -216,
           -284,
           -352,
@@ -28877,7 +28873,7 @@
         "greed": 32,
         "ambition": 77,
         "personality": 63,
-        "workEthic": 57
+        "workEthic": 77
       },
       "ratings": {
         "speed": 89,
@@ -28915,7 +28911,7 @@
           0,
           0,
           0,
-          -86,
+          0,
           -144,
           -202,
           -259,
@@ -29025,8 +29021,8 @@
           0,
           0,
           0,
-          -89,
-          -171,
+          0,
+          -71,
           -254,
           -336,
           -419,
@@ -29101,7 +29097,7 @@
         "loyalty": 53,
         "greed": 85,
         "ambition": 79,
-        "personality": 45,
+        "personality": 75,
         "workEthic": 83
       },
       "ratings": {
@@ -29133,8 +29129,8 @@
           0,
           0,
           0,
-          -89,
-          -142,
+          0,
+          -42,
           -194,
           -247,
           -300,
@@ -29261,9 +29257,9 @@
           0,
           0,
           0,
-          -86,
-          -144,
-          -202,
+          0,
+          0,
+          -20,
           -259,
           -317,
           -375,
@@ -29374,7 +29370,7 @@
           0,
           0,
           0,
-          -89,
+          0,
           -142,
           -194,
           -247,
@@ -29457,8 +29453,8 @@
         "loyalty": 78,
         "greed": 56,
         "ambition": 93,
-        "personality": 27,
-        "workEthic": 27
+        "personality": 87,
+        "workEthic": 77
       },
       "ratings": {
         "speed": 63,
@@ -29489,8 +29485,8 @@
           0,
           0,
           0,
-          -89,
-          -142,
+          0,
+          -42,
           -194,
           -247,
           -300,
